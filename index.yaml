@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   code-server:
   - apiVersion: v2
+    appVersion: 4.150.0
+    created: "2026-12-27T16:48:16.771504867Z"
+    description: A Helm chart for coder/code-server
+    digest: 81b6b7cd6463d1573c1d133055476360dd27d803413fb39f5452542ca869dabe
+    name: code-server
+    type: application
+    urls:
+    - code-server-3.62.0.tgz
+    version: 3.62.0
+  - apiVersion: v2
     appVersion: 4.145.2
     created: "2026-11-20T22:39:53.417654077Z"
     description: A Helm chart for coder/code-server
@@ -411,4 +421,4 @@ entries:
     urls:
     - https://tim-krehan.github.io/code-server/code-server-3.26.4.tgz
     version: 3.26.4
-generated: "2026-11-20T22:39:53.417956411Z"
+generated: "2026-12-27T16:48:16.771836695Z"
